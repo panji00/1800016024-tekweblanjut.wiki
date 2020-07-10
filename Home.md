@@ -61,6 +61,15 @@ kita buat terlebih dahulu view_user disini saya menggunkan boostrap lagi dengan 
 
 ![image](https://user-images.githubusercontent.com/62321290/87168917-61b33080-c2f9-11ea-986c-b5d7ef57bec8.png)
 
+- lalu membuat Controlernya untuk menampilkan view pada halaman view_user sebgai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87169393-1cdbc980-c2fa-11ea-9237-ef57485025d0.png)
+
+- kemudian kita lihat hasilnya dengan mengakses localhost:8080/User 
+
+![image](https://user-images.githubusercontent.com/62321290/87169623-7643f880-c2fa-11ea-86d3-665b6c164857.png)
+
+
 
 
  
