@@ -78,6 +78,17 @@ maka hasilnya akan seperti ini
 ![image](https://user-images.githubusercontent.com/62321290/87171879-86a9a280-c2fd-11ea-80bd-c96cb77ad31d.png)
 
 - kemudian kita menampilkan halaman ketika user salah meng imputkan data 
+pertama kita buka Login.php, ketika user mengimputkan data maka muncul pesan username/password salah kodenya sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87172281-31ba5c00-c2fe-11ea-96a0-95441abe6fd0.png)
+
+lalu kita buka lagi Login pada browser kemudian inputkan data yg salah
+
+![image](https://user-images.githubusercontent.com/62321290/87172388-5f9fa080-c2fe-11ea-83af-437866cae364.png)
+
+maka hasilnya seperti diatas
+
+
 
 
 
