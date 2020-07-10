@@ -69,6 +69,18 @@ kita buat terlebih dahulu view_user disini saya menggunkan boostrap lagi dengan 
 
 ![image](https://user-images.githubusercontent.com/62321290/87169623-7643f880-c2fa-11ea-86d3-665b6c164857.png)
 
+- kemudian kita mencoba membuka projek kemudia memasukan input yg benar
+
+![image](https://user-images.githubusercontent.com/62321290/87171642-274b9280-c2fd-11ea-9227-1ea15e5ee5f2.png)
+
+maka hasilnya akan seperti ini 
+
+![image](https://user-images.githubusercontent.com/62321290/87171879-86a9a280-c2fd-11ea-80bd-c96cb77ad31d.png)
+
+- kemudian kita menampilkan halaman ketika user salah meng imputkan data 
+
+
+
 
 
 
