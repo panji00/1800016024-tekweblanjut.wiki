@@ -82,11 +82,26 @@ pertama kita buka Login.php, ketika user mengimputkan data maka muncul pesan use
 
 ![image](https://user-images.githubusercontent.com/62321290/87172281-31ba5c00-c2fe-11ea-96a0-95441abe6fd0.png)
 
+kemudian kita tampilkan pada user_form kodenya sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87172685-ccb33600-c2fe-11ea-9d96-1ffaaf60949c.png)
+
 lalu kita buka lagi Login pada browser kemudian inputkan data yg salah
 
 ![image](https://user-images.githubusercontent.com/62321290/87172388-5f9fa080-c2fe-11ea-83af-437866cae364.png)
 
 maka hasilnya seperti diatas
+
+- membuat logout 
+pertama kita masuk dulu pada login kemudian masukan kodenya sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87172906-2ca9dc80-c2ff-11ea-9404-b5d27e20138f.png)
+
+kemudian masuk pada bagian user_view kita tambahkan kode sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87173103-709ce180-c2ff-11ea-8fed-3648cbb28647.png)
+
+
 
 
 
