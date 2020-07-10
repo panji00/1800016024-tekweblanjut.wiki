@@ -101,6 +101,20 @@ kemudian masuk pada bagian user_view kita tambahkan kode sebagai berikut;
 
 ![image](https://user-images.githubusercontent.com/62321290/87173103-709ce180-c2ff-11ea-8fed-3648cbb28647.png)
 
+Ketika user mengklik bagian logout maka secara automatis kembali kehalaman login
+
+![image](https://user-images.githubusercontent.com/62321290/87173423-ee60ed00-c2ff-11ea-9729-cc26c197b90d.png)
+
+![image](https://user-images.githubusercontent.com/62321290/87173457-fcaf0900-c2ff-11ea-9631-015c9e32fbba.png)
+
+- kemudian bagian terakhir kita menampilkan Hello sesuai nama usernya, kemudian kita sedikit pada user_view 
+kodenya sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87173948-adb5a380-c300-11ea-91ac-edc2f6691786.png)
+
+maka hasilnya halamanya 
+ 
+
 
 
 
