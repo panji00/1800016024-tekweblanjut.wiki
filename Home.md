@@ -18,10 +18,34 @@ database, user nama, password, dst.
 
 ![image](https://user-images.githubusercontent.com/62321290/87164729-5230e900-c2f3-11ea-8f19-656a0c7d6dfb.png)
 
-Membuat Model
+- Membuat Model
 Buat file model dengan nama M_user.php di folder ‘app/Models’, kemudian masukin kodenya sebagai berikut;
 
 ![image](https://user-images.githubusercontent.com/62321290/87165358-3d088a00-c2f4-11ea-9843-9c6a65217490.png)
+
+- Membuat Controller
+Buat file controller dengan nama User.php di folder ‘app/Controllers’
+
+![image](https://user-images.githubusercontent.com/62321290/87165742-c3bd6700-c2f4-11ea-987a-e9430cd9b75b.png)
+
+- Membuat View
+Buat file view dengan nama user_form.php di folder ‘app/Views’, untuk tampilan pada form tersebut saya menggunakkan template dari Bootstap
+kemudian copy kodingan pada starter template pada user_form sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87166302-92916680-c2f5-11ea-8e0b-1255d5986b91.png)
+
+- lalu kita membuka projek yg sudah kita buat
+pertama buka cmd lalu ketikan codenya sebagai berikut;
+![image](https://user-images.githubusercontent.com/62321290/87166702-22371500-c2f6-11ea-9ebd-cb1713b92a83.png)
+
+kemudian kita akses localhost:8080 terlebih dahulu untuk memastikan CI.4 bisa dibuka
+
+![image](https://user-images.githubusercontent.com/62321290/87166945-78a45380-c2f6-11ea-903a-a67c903e751d.png)
+
+lalu kita akses akses projek kita dengan membuka url localhost:8080/Login maka tampilannya akan seperti ini;
+
+![image](https://user-images.githubusercontent.com/62321290/87167108-aab5b580-c2f6-11ea-9c94-7d11045e7f74.png)
+
 
 
 
