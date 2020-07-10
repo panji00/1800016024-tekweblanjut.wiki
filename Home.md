@@ -113,7 +113,9 @@ kodenya sebagai berikut;
 ![image](https://user-images.githubusercontent.com/62321290/87173948-adb5a380-c300-11ea-91ac-edc2f6691786.png)
 
 maka hasilnya halamanya 
- 
+
+![image](https://user-images.githubusercontent.com/62321290/87174157-fa997a00-c300-11ea-8031-408f1f7f9e2b.png)
+
 
 
 
