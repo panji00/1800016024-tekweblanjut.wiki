@@ -15,3 +15,7 @@ lalu kemudian isi database tersebut seperti berikut;
 - Konfigurasi database
 Cara 1. Ubah konfigurasi database di “app/Config/Database.php” sesuaikan host, nama
 database, user nama, password, dst.
+
+![image](https://user-images.githubusercontent.com/62321290/87164729-5230e900-c2f3-11ea-8f19-656a0c7d6dfb.png)
+
+
