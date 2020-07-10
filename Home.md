@@ -56,6 +56,11 @@ Dengan nama login_action yang akan mengambil input yang diisi oleh user sebagai 
 
 ![image](https://user-images.githubusercontent.com/62321290/87168034-1a787000-c2f8-11ea-90e8-7c979070bfea.png)
 
+- kemudian kita membuat halaman yang bisa tampil ketika user berhasil login 
+kita buat terlebih dahulu view_user disini saya menggunkan boostrap lagi dengan jumbotron sebegai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87168917-61b33080-c2f9-11ea-986c-b5d7ef57bec8.png)
+
 
 
  
