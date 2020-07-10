@@ -18,4 +18,10 @@ database, user nama, password, dst.
 
 ![image](https://user-images.githubusercontent.com/62321290/87164729-5230e900-c2f3-11ea-8f19-656a0c7d6dfb.png)
 
+Membuat Model
+Buat file model dengan nama M_user.php di folder ‘app/Models’, kemudian masukin kodenya sebagai berikut;
+
+![image](https://user-images.githubusercontent.com/62321290/87165358-3d088a00-c2f4-11ea-9843-9c6a65217490.png)
+
+
 
