@@ -116,6 +116,17 @@ maka hasilnya halamanya
 
 ![image](https://user-images.githubusercontent.com/62321290/87174157-fa997a00-c300-11ea-8031-408f1f7f9e2b.png)
 
+selesai, kemudian hasil data-data para user
+
+![image](https://user-images.githubusercontent.com/62321290/87174435-5b28b700-c301-11ea-84e9-a7364021c505.png)
+
+![image](https://user-images.githubusercontent.com/62321290/87174495-6f6cb400-c301-11ea-923e-b0e01e2b0981.png)
+
+dan ini tampilan Form Loginya
+
+![image](https://user-images.githubusercontent.com/62321290/87174570-8f03dc80-c301-11ea-8fc2-29f06ce991e4.png)
+
+
 
 
 
