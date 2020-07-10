@@ -46,12 +46,12 @@ lalu kita akses akses projek kita dengan membuka url localhost:8080/Login maka t
 
 ![image](https://user-images.githubusercontent.com/62321290/87167108-aab5b580-c2f6-11ea-9c94-7d11045e7f74.png)
 
-- membuat Action 
-Pada tampilan form kita membutuhkan action agar saat kita memngakses form bisa diarahkan ke login sebegai berikut;
+- membuat Action Pada tampilan form 
+kita membutuhkan action agar saat kita memngakses form bisa diarahkan ke login sebegai berikut;
 
 ![image](https://user-images.githubusercontent.com/62321290/87167665-860e0d80-c2f7-11ea-9fb9-b41aebafd84a.png)
 
-- lalu kita buat function 
+- lalu kita buat function pada Login
 Dengan nama login_action yang akan mengambil input yang diisi oleh user sebagai berikut;
 
 ![image](https://user-images.githubusercontent.com/62321290/87168034-1a787000-c2f8-11ea-90e8-7c979070bfea.png)
